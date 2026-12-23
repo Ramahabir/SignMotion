@@ -85,3 +85,14 @@ Electronics  generator/schematic.py, then board.py with KiCad's Python, then fab
 Firmware     python make_shapes.py    handshape table from Mechanical/shapes.json
              zig c++ -std=c++17 tests/state.cpp -o state && ./state
 ```
+
+## License
+
+Copyright (c) 2026 Rama Habir.
+
+| Applies to | License |
+|---|---|
+| Source code: everything in `Firmware`, and all `.py` files in the other folders | [MIT](LICENSE) |
+| Hardware design and documentation: everything else in `Electronics`, `Mechanical`, `Docs` and `Procurement` | [CERN-OHL-P v2](LICENSE-HARDWARE) |
+
+Symbols, footprints and 3D models from the KiCad libraries keep the [KiCad library license](https://www.kicad.org/libraries/license/). Product names and trademarks belong to their owners.
