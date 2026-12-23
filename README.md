@@ -27,6 +27,7 @@ It is a practice tool for handshapes. It is not an interpreter: ASL also uses mo
 | [Mechanical/Fusion](Mechanical/Fusion) | Assembled Autodesk Fusion file with joints (`.f3d`), STEP assembly, and the scripts that make them |
 | [Electronics](Electronics) | [KiCad project](Electronics/KiCad), schematic [PDF](Electronics/Review/Schematic.pdf) and [SVG](Electronics/Review/Schematic.svg), Gerbers, assembly files, ERC and DRC reports |
 | [Firmware](Firmware) | Arduino sketch and tests |
+| [Procurement/SignMotion-R2-BOM.xlsx](Procurement/SignMotion-R2-BOM.xlsx) | Full bill of materials: parts, prices in rupiah (listed or estimated), printed parts and tools |
 
 ## Schematic and PCB
 

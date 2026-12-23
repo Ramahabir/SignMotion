@@ -1,6 +1,6 @@
 # Build guide
 
-Allow a weekend plus about 22 hours of printing. You need basic soldering and a multimeter. Printed parts are listed in [print-list.csv](../Mechanical/print-list.csv) and carrier board parts in [SM-08B-BOM.csv](../Electronics/Fabrication/SM-08B-BOM.csv).
+Allow a weekend plus about 22 hours of printing. You need basic soldering and a multimeter. All parts and quantities are in the [BOM](../Procurement/SignMotion-R2-BOM.xlsx). Printed parts are also listed in [print-list.csv](../Mechanical/print-list.csv) and carrier board parts in [SM-08B-BOM.csv](../Electronics/Fabrication/SM-08B-BOM.csv).
 
 ![Exploded view](images/exploded.png)
 
