@@ -1,0 +1,740 @@
+{
+ "P01_base": {
+  "group": "base",
+  "kind": "print",
+  "colour": "1B6E6B",
+  "solid": true
+ },
+ "P02_cradle": {
+  "group": "base",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "P03_socket": {
+  "group": "base",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "P04_rotor": {
+  "group": "wrist",
+  "kind": "print",
+  "colour": "1B6E6B",
+  "solid": true
+ },
+ "Bearing": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "S6_case": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S6_ears": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S6_head": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S6_hub": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S6_horn": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P05_chassis": {
+  "group": "wrist",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "P06_palm_cover": {
+  "group": "wrist",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "P07_back_shell": {
+  "group": "wrist",
+  "kind": "print",
+  "colour": "1B6E6B",
+  "solid": true
+ },
+ "S0_case": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S0_ears": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S0_head": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S0_hub": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S0_horn": {
+  "group": "reel0",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P08_drum_0": {
+  "group": "reel0",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "K1_index": {
+  "group": "knuckle0",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "F45_proximal_0": {
+  "group": "finger0",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "D43_tip_0": {
+  "group": "tip0",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "Pin_low_0": {
+  "group": "knuckle0",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pin_high_0": {
+  "group": "finger0",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Cord_0": {
+  "group": "wrist",
+  "kind": "cord",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "Pivot_0": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pivot_head_0": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "S1_case": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S1_ears": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S1_head": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S1_hub": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S1_horn": {
+  "group": "reel1",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P08_drum_1": {
+  "group": "reel1",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "K2_middle": {
+  "group": "knuckle1",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "F50_proximal_1": {
+  "group": "finger1",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "D46_tip_1": {
+  "group": "tip1",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "Pin_low_1": {
+  "group": "knuckle1",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pin_high_1": {
+  "group": "finger1",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Cord_1": {
+  "group": "wrist",
+  "kind": "cord",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "Pivot_1": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pivot_head_1": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "S2_case": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S2_ears": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S2_head": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S2_hub": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S2_horn": {
+  "group": "reel2",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P08_drum_2": {
+  "group": "reel2",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "K3_ring": {
+  "group": "knuckle2",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "F46_proximal_2": {
+  "group": "finger2",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "D43_tip_2": {
+  "group": "tip2",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "Pin_low_2": {
+  "group": "knuckle2",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pin_high_2": {
+  "group": "finger2",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Cord_2": {
+  "group": "wrist",
+  "kind": "cord",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "Pivot_2": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pivot_head_2": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "S3_case": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S3_ears": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S3_head": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S3_hub": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S3_horn": {
+  "group": "reel3",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P08_drum_3": {
+  "group": "reel3",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "K4_pinky": {
+  "group": "knuckle3",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "F37_proximal_3": {
+  "group": "finger3",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "D35_tip_3": {
+  "group": "tip3",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "Pin_low_3": {
+  "group": "knuckle3",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pin_high_3": {
+  "group": "finger3",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Cord_3": {
+  "group": "wrist",
+  "kind": "cord",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "Pivot_3": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "Pivot_head_3": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Cover_head_0": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Cover_head_1": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Cover_head_2": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Cover_head_3": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "S7_case": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S7_ears": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S7_head": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S7_hub": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S7_horn": {
+  "group": "crank",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P09_crank": {
+  "group": "crank",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "P10_link_index": {
+  "group": "link_index",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "P11_link_ring": {
+  "group": "link_ring",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "P12_link_pinky": {
+  "group": "link_pinky",
+  "kind": "print",
+  "colour": "F0884A",
+  "solid": true
+ },
+ "S4_case": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S4_ears": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S4_head": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S4_hub": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S4_horn": {
+  "group": "yoke",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P13_yoke": {
+  "group": "yoke",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "S5_case": {
+  "group": "yoke",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S5_ears": {
+  "group": "yoke",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S5_head": {
+  "group": "yoke",
+  "kind": "hardware",
+  "colour": "31597A",
+  "solid": true
+ },
+ "S5_hub": {
+  "group": "yoke",
+  "kind": "hardware",
+  "colour": "D8B25A",
+  "solid": true
+ },
+ "S5_horn": {
+  "group": "thumb",
+  "kind": "hardware",
+  "colour": "F5F5F0",
+  "solid": true
+ },
+ "P14_thumb": {
+  "group": "thumb",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "P18_servo_cap": {
+  "group": "yoke",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "Pivot_head_4": {
+  "group": "wrist",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Standoff_0": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Standoff_1": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Standoff_2": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Standoff_3": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Standoff_4": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Standoff_5": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Standoff_6": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Standoff_7": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "E8E8E8",
+  "solid": true
+ },
+ "Carrier": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "14323A",
+  "solid": true
+ },
+ "Uno": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "12715F",
+  "solid": true
+ },
+ "Uno_header_0": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Uno_header_1": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Uno_usb": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "A7B0B4",
+  "solid": true
+ },
+ "P15_face": {
+  "group": "base",
+  "kind": "print",
+  "colour": "EDE9DC",
+  "solid": true
+ },
+ "Oled_glass": {
+  "group": "base",
+  "kind": "screen",
+  "colour": "05090C",
+  "solid": true
+ },
+ "Oled_board": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "14323A",
+  "solid": true
+ },
+ "P16_clamp_0": {
+  "group": "base",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "P16_clamp_1": {
+  "group": "base",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "P17_hood": {
+  "group": "base",
+  "kind": "print",
+  "colour": "27343C",
+  "solid": true
+ },
+ "Power_button": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Power_button_cap": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "C8372D",
+  "solid": true
+ },
+ "Foot_0": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Foot_1": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Foot_2": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Foot_3": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Foot_4": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ },
+ "Foot_5": {
+  "group": "base",
+  "kind": "hardware",
+  "colour": "10191E",
+  "solid": true
+ }
+}

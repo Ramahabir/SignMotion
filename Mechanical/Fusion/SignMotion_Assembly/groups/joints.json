@@ -1,0 +1,466 @@
+{
+ "order": [
+  "01_Base",
+  "02_Palm",
+  "10_Index_drum",
+  "10_Index_knuckle",
+  "10_Index_proximal",
+  "10_Index_tip",
+  "11_Middle_drum",
+  "11_Middle_knuckle",
+  "11_Middle_proximal",
+  "11_Middle_tip",
+  "12_Ring_drum",
+  "12_Ring_knuckle",
+  "12_Ring_proximal",
+  "12_Ring_tip",
+  "13_Pinky_drum",
+  "13_Pinky_knuckle",
+  "13_Pinky_proximal",
+  "13_Pinky_tip",
+  "05_Spread_crank",
+  "05_Link_index",
+  "05_Link_ring",
+  "05_Link_pinky",
+  "03_Thumb_swing",
+  "04_Thumb"
+ ],
+ "count": 177,
+ "joints": [
+  {
+   "name": "Wrist",
+   "parent": "01_Base",
+   "child": "02_Palm",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "point": [
+    1.5344447001402716e-14,
+    -40.0,
+    0.0
+   ],
+   "min": -20.0,
+   "max": 20.0
+  },
+  {
+   "name": "Thumb_swing",
+   "parent": "02_Palm",
+   "child": "03_Thumb_swing",
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "point": [
+    53.999999999999986,
+    -5.684341886080802e-14,
+    141.0
+   ],
+   "min": -55.0,
+   "max": 105.0
+  },
+  {
+   "name": "Thumb_lift",
+   "parent": "03_Thumb_swing",
+   "child": "04_Thumb",
+   "axis": [
+    0.8191520442889919,
+    6.28702673637926e-17,
+    -0.573576436351046
+   ],
+   "point": [
+    88.60239738642179,
+    -65.99999999999994,
+    126.53733721999112
+   ],
+   "min": 0.0,
+   "max": 62.0
+  },
+  {
+   "name": "Spread",
+   "parent": "02_Palm",
+   "child": "05_Spread_crank",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "point": [
+    10.999999999999993,
+    0.0,
+    174.0
+   ],
+   "min": 0.0,
+   "max": 41.9
+  },
+  {
+   "name": "Link_index_crank",
+   "parent": "05_Spread_crank",
+   "child": "05_Link_index",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "point": [
+    10.99999999999991,
+    0.0,
+    179.99999999999997
+   ],
+   "min": 0.0,
+   "max": 36.91
+  },
+  {
+   "name": "Link_index_knuckle",
+   "parent": "10_Index_knuckle",
+   "child": "05_Link_index",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "point": [
+    32.99999999999992,
+    0.0,
+    175.99999999999997
+   ],
+   "min": 0.0,
+   "max": 16.99
+  },
+  {
+   "name": "Link_ring_crank",
+   "parent": "05_Spread_crank",
+   "child": "05_Link_ring",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "point": [
+    10.99999999999996,
+    0.0,
+    168.0
+   ],
+   "min": 0.0,
+   "max": 38.79
+  },
+  {
+   "name": "Link_ring_knuckle",
+   "parent": "12_Ring_knuckle",
+   "child": "05_Link_ring",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "point": [
+    -10.99999999999993,
+    0.0,
+    172.00000000000009
+   ],
+   "min": 0.0,
+   "max": 6.9
+  },
+  {
+   "name": "Link_pinky_ring",
+   "parent": "12_Ring_knuckle",
+   "child": "05_Link_pinky",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "point": [
+    -10.999999999999956,
+    0.0,
+    172.0
+   ],
+   "min": 0.0,
+   "max": 10.46
+  },
+  {
+   "name": "Link_pinky_knuckle",
+   "parent": "13_Pinky_knuckle",
+   "child": "05_Link_pinky",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "point": [
+    -32.99999999999972,
+    0.0,
+    179.0
+   ],
+   "min": 0.0,
+   "max": 15.44
+  },
+  {
+   "name": "Index_spread",
+   "parent": "02_Palm",
+   "child": "10_Index_knuckle",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "point": [
+    33.0,
+    0.0,
+    194.00000000000003
+   ],
+   "min": 0.0,
+   "max": 12.0
+  },
+  {
+   "name": "Index_base_joint",
+   "parent": "10_Index_knuckle",
+   "child": "10_Index_proximal",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "point": [
+    0.0,
+    -39.99999999999999,
+    213.0
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Index_tip_joint",
+   "parent": "10_Index_proximal",
+   "child": "10_Index_tip",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "point": [
+    0.0,
+    -40.000000000000014,
+    257.99999999999994
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Index_drum",
+   "parent": "02_Palm",
+   "child": "10_Index_drum",
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "point": [
+    38.950000000000024,
+    -5.684341886080802e-14,
+    97.99999999999999
+   ],
+   "min": 0.0,
+   "max": 129.21
+  },
+  {
+   "name": "Middle_base_joint",
+   "parent": "11_Middle_knuckle",
+   "child": "11_Middle_proximal",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "point": [
+    0.0,
+    -39.99999999999999,
+    213.0
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Middle_tip_joint",
+   "parent": "11_Middle_proximal",
+   "child": "11_Middle_tip",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "point": [
+    0.0,
+    -39.99999999999997,
+    263.0
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Middle_drum",
+   "parent": "02_Palm",
+   "child": "11_Middle_drum",
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "point": [
+    16.95000000000001,
+    -5.684341886080802e-14,
+    98.0
+   ],
+   "min": 0.0,
+   "max": 129.21
+  },
+  {
+   "name": "Ring_spread",
+   "parent": "02_Palm",
+   "child": "12_Ring_knuckle",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "point": [
+    -10.999999999999947,
+    0.0,
+    194.00000000000006
+   ],
+   "min": 0.0,
+   "max": 10.01
+  },
+  {
+   "name": "Ring_base_joint",
+   "parent": "12_Ring_knuckle",
+   "child": "12_Ring_proximal",
+   "axis": [
+    1.0,
+    0.0,
+    -4.030425819921086e-16
+   ],
+   "point": [
+    1.5077164409033677e-13,
+    -40.0,
+    213.0
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Ring_tip_joint",
+   "parent": "12_Ring_proximal",
+   "child": "12_Ring_tip",
+   "axis": [
+    1.0,
+    0.0,
+    -4.030425819921086e-16
+   ],
+   "point": [
+    1.8333265642909496e-13,
+    -39.99999999999997,
+    259.0
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Ring_drum",
+   "parent": "02_Palm",
+   "child": "12_Ring_drum",
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "point": [
+    -5.050000000000009,
+    -5.684341886080802e-14,
+    97.99999999999999
+   ],
+   "min": 0.0,
+   "max": 129.21
+  },
+  {
+   "name": "Pinky_spread",
+   "parent": "02_Palm",
+   "child": "13_Pinky_knuckle",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "point": [
+    -32.99999999999999,
+    0.0,
+    193.99999999999997
+   ],
+   "min": 0.0,
+   "max": 14.99
+  },
+  {
+   "name": "Pinky_base_joint",
+   "parent": "13_Pinky_knuckle",
+   "child": "13_Pinky_proximal",
+   "axis": [
+    1.0,
+    0.0,
+    -9.068458094822443e-16
+   ],
+   "point": [
+    3.3923619920325766e-13,
+    -40.00000000000003,
+    213.0
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Pinky_tip_joint",
+   "parent": "13_Pinky_proximal",
+   "child": "13_Pinky_tip",
+   "axis": [
+    1.0,
+    4.967406955815817e-32,
+    -9.068458094822443e-16
+   ],
+   "point": [
+    3.9816455305546674e-13,
+    -39.99999999999997,
+    250.0
+   ],
+   "min": 0.0,
+   "max": 83.0
+  },
+  {
+   "name": "Pinky_drum",
+   "parent": "02_Palm",
+   "child": "13_Pinky_drum",
+   "axis": [
+    -0.0,
+    -1.0,
+    -0.0
+   ],
+   "point": [
+    -27.05000000000001,
+    -5.684341886080802e-14,
+    97.99999999999999
+   ],
+   "min": 0.0,
+   "max": 129.21
+  }
+ ],
+ "fixed": [
+  "02_Palm",
+  "11_Middle_knuckle"
+ ],
+ "carrier": "Carrier.step",
+ "carrier_move": [
+  -197.0,
+  154.0,
+  14.0
+ ]
+}

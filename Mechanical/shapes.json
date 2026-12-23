@@ -1,0 +1,19 @@
+{
+ "REST": {"curl": [0, 0, 0, 0], "spread": 0, "swing": -35, "lift": 0, "tier": 1},
+ "A": {"curl": [100, 100, 100, 100], "spread": 0, "swing": 0, "lift": 0, "tier": 1},
+ "B": {"curl": [0, 0, 0, 0], "spread": 0, "swing": 60, "lift": 0, "tier": 1},
+ "I": {"curl": [100, 100, 100, 0], "spread": 0, "swing": 46, "lift": 53, "tier": 1},
+ "L": {"curl": [0, 100, 100, 100], "spread": 0, "swing": -90, "lift": 0, "tier": 1},
+ "S": {"curl": [100, 100, 100, 100], "spread": 0, "swing": 46, "lift": 53, "tier": 1},
+ "U": {"curl": [0, 0, 100, 100], "spread": 0, "swing": 56, "lift": 44, "tier": 1},
+ "V": {"curl": [0, 0, 100, 100], "spread": 100, "swing": 56, "lift": 44, "tier": 1},
+ "W": {"curl": [0, 0, 0, 100], "spread": 100, "swing": 70, "lift": 42, "tier": 1},
+ "Y": {"curl": [100, 100, 100, 0], "spread": 0, "swing": -75, "lift": 0, "tier": 1},
+ "ILY": {"curl": [0, 100, 100, 0], "spread": 0, "swing": -75, "lift": 0, "tier": 1},
+ "5": {"curl": [0, 0, 0, 0], "spread": 100, "swing": -60, "lift": 0, "tier": 1},
+ "4": {"curl": [0, 0, 0, 0], "spread": 100, "swing": 60, "lift": 0, "tier": 1},
+ "C": {"curl": [45, 45, 45, 45], "spread": 0, "swing": 10, "lift": 50, "tier": 2},
+ "D": {"curl": [0, 84, 84, 84], "spread": 0, "swing": 24, "lift": 30, "tier": 2},
+ "F": {"curl": [76, 0, 0, 0], "spread": 60, "swing": 18, "lift": 40, "tier": 2},
+ "O": {"curl": [84, 84, 84, 84], "spread": 0, "swing": 30, "lift": 45, "tier": 2}
+}
