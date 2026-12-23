@@ -48,7 +48,9 @@ Screenshots of the project files open in KiCad 10. The board is the SM-08B servo
 
 Point-to-point wiring between the boards, drawn by [make_wiring.py](Docs/make_wiring.py). The KiCad schematic above is the reference for the carrier circuit.
 
-![Wiring diagram](Docs/Wiring.svg)
+![Wiring diagram](Docs/images/wiring.png)
+
+Vector version: [Wiring.svg](Docs/Wiring.svg)
 
 ## CAD
 
